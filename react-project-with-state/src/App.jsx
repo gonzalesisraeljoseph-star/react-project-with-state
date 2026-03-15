@@ -45,7 +45,7 @@ export default function App() {
           setCount(Number(countToSet))
           setCountToSet(0);
         }}
-        >Set to {setCount}</button>
+        >Set to {countToSet}</button>
       </div>
     </>
   );
